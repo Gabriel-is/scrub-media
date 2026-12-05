@@ -13,3 +13,8 @@ The clips show scenes from Blender Foundation open movies, used under
 
 Subtitles are the films' community translations from download.blender.org.
 The clips are silent; the films' soundtracks are not used.
+
+## Files
+
+: the clips and stills on the scrub page (1280x720 H.264, silent), each with a poster frame (.jpg).
+Link them from the page by commit, e.g. , so a cached file never changes under the page.
