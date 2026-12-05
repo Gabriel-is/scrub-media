@@ -5,16 +5,20 @@ Served to the page through the jsDelivr CDN. Kept out of the site repo on purpos
 
 ## Footage credits
 
-The clips show scenes from Blender Foundation open movies, used under
-[Creative Commons Attribution 3.0](https://creativecommons.org/licenses/by/3.0/):
+The clips show scenes from Blender Foundation open movies, used under Creative Commons licences:
 
-- **Sintel** © copyright Blender Foundation | durian.blender.org
-- **Tears of Steel** © copyright Blender Foundation | mango.blender.org
+- **Sintel** © copyright Blender Foundation | durian.blender.org ([CC BY 3.0](https://creativecommons.org/licenses/by/3.0/))
+- **Tears of Steel** © copyright Blender Foundation | mango.blender.org ([CC BY 3.0](https://creativecommons.org/licenses/by/3.0/))
+- **Big Buck Bunny** © copyright 2008, Blender Foundation | www.bigbuckbunny.org ([CC BY 3.0](https://creativecommons.org/licenses/by/3.0/))
+- **Elephants Dream** © copyright 2006, Blender Foundation / Netherlands Media Art Institute | www.elephantsdream.org ([CC BY 2.5](https://creativecommons.org/licenses/by/2.5/))
+- **Caminandes: Gran Dillama** © Blender Foundation | caminandes.com ([CC BY](https://creativecommons.org/licenses/by/3.0/))
 
 Subtitles are the films' community translations from download.blender.org.
 The clips are silent; the films' soundtracks are not used.
 
 ## Files
 
-: the clips and stills on the scrub page (1280x720 H.264, silent), each with a poster frame (.jpg).
-Link them from the page by commit, e.g. , so a cached file never changes under the page.
+`showcase/`: the clips and stills on the scrub page (H.264, silent, 1280 wide), each with a poster frame (`.jpg`).
+Link them from the page by commit, e.g.
+`https://cdn.jsdelivr.net/gh/Gabriel-is/scrub-media@<commit>/showcase/glow.mp4`,
+so a cached file never changes under the page.
