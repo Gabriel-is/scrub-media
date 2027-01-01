@@ -22,3 +22,9 @@ The clips are silent; the films' soundtracks are not used.
 Link them from the page by commit, e.g.
 `https://cdn.jsdelivr.net/gh/Gabriel-is/scrub-media@<commit>/showcase/glow.mp4`,
 so a cached file never changes under the page.
+
+## Why there is a `pack-60fps` branch
+
+jsDelivr refuses a commit whose files add up to more than 50 MB. This branch holds only the ten 60 fps clips,
+so its commit stays under the limit; the page pins the older clips to an earlier commit of `main`.
+Keep this branch: the page links to its commit. New clips go in a new pack, not on top of this one.
